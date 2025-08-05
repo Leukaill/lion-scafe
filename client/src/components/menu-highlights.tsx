@@ -60,7 +60,7 @@ export default function MenuHighlights() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-playfair font-bold text-lion-dark mb-6">
-            Our Premium Selection
+            Our Signature Selection
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Discover our carefully curated menu featuring the finest baked goods and specialty beverages

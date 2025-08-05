@@ -75,6 +75,13 @@ export default function Navigation() {
               App
             </button>
             <button
+              onClick={() => scrollToSection("testimonials")}
+              className="text-lion-dark hover:text-lion-orange transition-colors duration-200"
+              data-testid="nav-testimonials"
+            >
+              Reviews
+            </button>
+            <button
               onClick={() => scrollToSection("contact")}
               className="text-lion-dark hover:text-lion-orange transition-colors duration-200"
               data-testid="nav-contact"
@@ -126,6 +133,13 @@ export default function Navigation() {
                 data-testid="mobile-nav-app"
               >
                 App
+              </button>
+              <button
+                onClick={() => scrollToSection("testimonials")}
+                className="block w-full text-left text-lion-dark hover:text-lion-orange transition-colors duration-200"
+                data-testid="mobile-nav-testimonials"
+              >
+                Reviews
               </button>
               <button
                 onClick={() => scrollToSection("contact")}

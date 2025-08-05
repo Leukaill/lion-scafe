@@ -9,7 +9,7 @@ export default function PremiumShowcase() {
             Artisan Excellence
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Every morning, our master bakers craft premium pastries and our baristas prepare exceptional coffee experiences that elevate your daily rituals.
+            Every morning, our master bakers craft exceptional pastries and our baristas prepare extraordinary coffee experiences that elevate your daily rituals.
           </p>
         </div>
 
@@ -18,7 +18,7 @@ export default function PremiumShowcase() {
           <div className="space-y-8">
             <div>
               <h3 className="text-3xl font-playfair font-semibold text-lion-dark mb-4">
-                Premium Bakery
+                Artisan Bakery
               </h3>
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
                 From flaky croissants to artisan sourdough, each baked good is crafted with precision using the finest ingredients and time-honored techniques.
@@ -30,7 +30,7 @@ export default function PremiumShowcase() {
                 </li>
                 <li className="flex items-center text-gray-700">
                   <CheckCircle className="text-lion-orange mr-3 h-5 w-5" />
-                  Premium European pastries
+                  European-style pastries
                 </li>
                 <li className="flex items-center text-gray-700">
                   <CheckCircle className="text-lion-orange mr-3 h-5 w-5" />
@@ -106,7 +106,7 @@ export default function PremiumShowcase() {
               <ul className="space-y-3">
                 <li className="flex items-center text-gray-700">
                   <CheckCircle className="text-lion-orange mr-3 h-5 w-5" />
-                  Single-origin premium beans
+                  Single-origin specialty beans
                 </li>
                 <li className="flex items-center text-gray-700">
                   <CheckCircle className="text-lion-orange mr-3 h-5 w-5" />

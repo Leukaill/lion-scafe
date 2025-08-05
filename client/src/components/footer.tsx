@@ -90,6 +90,15 @@ export default function Footer() {
               </li>
               <li>
                 <button 
+                  onClick={() => scrollToSection("testimonials")} 
+                  className="text-gray-300 hover:text-lion-orange transition-colors duration-200"
+                  data-testid="footer-testimonials-link"
+                >
+                  Reviews
+                </button>
+              </li>
+              <li>
+                <button 
                   onClick={() => scrollToSection("contact")} 
                   className="text-gray-300 hover:text-lion-orange transition-colors duration-200"
                   data-testid="footer-contact-link"

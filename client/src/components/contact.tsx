@@ -67,7 +67,7 @@ export default function Contact() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-playfair font-bold text-lion-dark mb-6">
-            Visit Our Premium Location
+            Visit Our Location
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Experience the Lion's difference in our beautifully designed space where every detail reflects our commitment to excellence

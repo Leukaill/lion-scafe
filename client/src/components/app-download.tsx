@@ -80,29 +80,92 @@ export default function AppDownload() {
           </div>
           <div className="relative">
             <div className="relative z-10">
-              {/* Smartphone mockup */}
-              <div className="w-80 h-96 mx-auto bg-gray-900 rounded-3xl p-2 shadow-2xl" data-testid="phone-mockup">
-                <div className="bg-white rounded-2xl h-full flex flex-col">
-                  <div className="h-12 bg-lion-orange rounded-t-2xl flex items-center justify-center">
-                    <span className="text-white font-semibold">Lion's Café & Bakery</span>
-                  </div>
-                  <div className="flex-1 p-4 space-y-4">
-                    <div className="bg-lion-cream rounded-xl p-4">
-                      <h4 className="font-semibold text-lion-dark mb-2">Today's Specials</h4>
-                      <div className="text-sm text-gray-600">Fresh Almond Croissants</div>
-                      <div className="text-sm text-gray-600">Seasonal Pumpkin Latte</div>
+              {/* Enhanced Smartphone mockup */}
+              <div className="w-80 h-[600px] mx-auto bg-gradient-to-b from-gray-900 to-black rounded-[3rem] p-3 shadow-2xl" data-testid="phone-mockup">
+                {/* Phone frame details */}
+                <div className="relative bg-white rounded-[2.5rem] h-full overflow-hidden">
+                  {/* Status bar */}
+                  <div className="h-8 bg-black rounded-t-[2.5rem] flex items-center justify-between px-6">
+                    <div className="flex items-center space-x-1">
+                      <div className="w-1 h-1 bg-white rounded-full"></div>
+                      <div className="w-1 h-1 bg-white rounded-full"></div>
+                      <div className="w-1 h-1 bg-white rounded-full"></div>
                     </div>
-                    <div className="bg-gray-50 rounded-xl p-4">
-                      <h4 className="font-semibold text-lion-dark mb-2">Quick Order</h4>
-                      <div className="grid grid-cols-2 gap-2">
-                        <button className="bg-lion-orange text-white py-2 px-3 rounded-lg text-xs">Coffee</button>
-                        <button className="bg-gray-200 text-gray-700 py-2 px-3 rounded-lg text-xs">Pastries</button>
+                    <div className="text-white text-xs font-medium">9:41</div>
+                    <div className="flex items-center space-x-1">
+                      <div className="w-4 h-2 bg-white rounded-sm"></div>
+                    </div>
+                  </div>
+                  
+                  {/* App header */}
+                  <div className="h-16 bg-gradient-to-r from-lion-orange to-lion-orange-light flex items-center justify-center">
+                    <span className="text-white font-bold text-lg">Lion's Café</span>
+                  </div>
+                  
+                  {/* App content */}
+                  <div className="flex-1 p-4 space-y-4 bg-gray-50">
+                    {/* Hero banner */}
+                    <div className="bg-lion-cream rounded-2xl p-4 relative overflow-hidden">
+                      <div className="absolute top-0 right-0 w-20 h-20 bg-lion-orange/20 rounded-full -mr-10 -mt-10"></div>
+                      <h3 className="font-bold text-lion-dark mb-2">Welcome Back!</h3>
+                      <p className="text-sm text-gray-600 mb-3">Your usual order is ready</p>
+                      <button className="bg-lion-orange text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                        Reorder Now
+                      </button>
+                    </div>
+                    
+                    {/* Quick actions */}
+                    <div className="grid grid-cols-2 gap-3">
+                      <div className="bg-white rounded-xl p-4 shadow-sm">
+                        <div className="w-8 h-8 bg-lion-orange/20 rounded-lg mb-2 flex items-center justify-center">
+                          <div className="w-4 h-4 bg-lion-orange rounded-sm"></div>
+                        </div>
+                        <h4 className="font-semibold text-gray-800 text-sm">Order Coffee</h4>
+                        <p className="text-xs text-gray-500">2 min pickup</p>
+                      </div>
+                      <div className="bg-white rounded-xl p-4 shadow-sm">
+                        <div className="w-8 h-8 bg-lion-orange/20 rounded-lg mb-2 flex items-center justify-center">
+                          <div className="w-4 h-4 bg-lion-orange rounded-sm"></div>
+                        </div>
+                        <h4 className="font-semibold text-gray-800 text-sm">Fresh Pastries</h4>
+                        <p className="text-xs text-gray-500">Just baked</p>
                       </div>
                     </div>
-                    <div className="bg-yellow-50 rounded-xl p-4">
-                      <h4 className="font-semibold text-yellow-800 mb-1">Loyalty Points</h4>
-                      <div className="text-sm text-yellow-600">850 points • Next reward at 1000</div>
+                    
+                    {/* Today's specials */}
+                    <div className="bg-white rounded-xl p-4 shadow-sm">
+                      <h4 className="font-semibold text-gray-800 mb-3">Today's Specials</h4>
+                      <div className="space-y-2">
+                        <div className="flex justify-between items-center">
+                          <span className="text-sm text-gray-600">Almond Croissant</span>
+                          <span className="text-sm font-semibold text-lion-orange">$6.75</span>
+                        </div>
+                        <div className="flex justify-between items-center">
+                          <span className="text-sm text-gray-600">Seasonal Latte</span>
+                          <span className="text-sm font-semibold text-lion-orange">$5.50</span>
+                        </div>
+                      </div>
                     </div>
+                    
+                    {/* Loyalty points */}
+                    <div className="bg-gradient-to-r from-lion-orange to-lion-orange-light rounded-xl p-4 text-white">
+                      <h4 className="font-semibold mb-2">Loyalty Points</h4>
+                      <div className="flex justify-between items-center">
+                        <span className="text-sm opacity-90">850 points</span>
+                        <span className="text-sm opacity-90">150 to next reward</span>
+                      </div>
+                      <div className="w-full bg-white/20 rounded-full h-2 mt-2">
+                        <div className="bg-white rounded-full h-2" style={{width: '85%'}}></div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  {/* Bottom navigation */}
+                  <div className="h-16 bg-white border-t border-gray-200 flex items-center justify-around">
+                    <div className="text-lion-orange text-xs font-semibold">Home</div>
+                    <div className="text-gray-400 text-xs">Menu</div>
+                    <div className="text-gray-400 text-xs">Orders</div>
+                    <div className="text-gray-400 text-xs">Profile</div>
                   </div>
                 </div>
               </div>

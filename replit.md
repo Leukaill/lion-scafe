@@ -1,6 +1,6 @@
 # Overview
 
-Lion's Café & Bakery is a premium restaurant website showcasing an elegant coffee shop and bakery establishment. The application features a modern single-page design with sections for menu highlights, story presentation, gallery display, and customer contact functionality. Built with React and TypeScript, it emphasizes visual appeal and user experience with smooth scrolling navigation and responsive design.
+Lion's Café & Bakery is a sophisticated restaurant website showcasing an elegant coffee shop and bakery establishment. The application features a modern single-page design with enhanced visual elements including rotating hero images, an interactive phone mockup for the mobile app section, customer testimonials, and a back-to-top button. Built with React and TypeScript, it emphasizes refined visual appeal and exceptional user experience with smooth scrolling navigation and responsive design.
 
 # User Preferences
 
