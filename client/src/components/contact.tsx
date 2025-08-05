@@ -63,100 +63,125 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-lion-cream" data-testid="contact">
+    <section id="contact" className="py-24 bg-gradient-to-br from-lion-cream via-white to-lion-cream" data-testid="contact">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center justify-center w-16 h-16 bg-lion-orange/10 rounded-full mb-6">
+            <MapPin className="text-lion-orange w-8 h-8" />
+          </div>
           <h2 className="text-4xl md:text-5xl font-playfair font-bold text-lion-dark mb-6">
             Visit Our Location
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Experience the Lion's difference in our beautifully designed space where every detail reflects our commitment to excellence
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-16">
           <div className="space-y-8">
-            <div className="bg-white rounded-2xl p-8 shadow-lg">
-              <h3 className="text-2xl font-playfair font-semibold text-lion-dark mb-6">Location & Hours</h3>
+            <div className="bg-white rounded-3xl p-10 shadow-xl border border-lion-orange/10">
+              <div className="flex items-center mb-8">
+                <div className="w-12 h-12 bg-lion-orange/10 rounded-full flex items-center justify-center mr-4">
+                  <MapPin className="text-lion-orange w-6 h-6" />
+                </div>
+                <h3 className="text-2xl font-playfair font-semibold text-lion-dark">Location & Contact</h3>
+              </div>
+              <div className="space-y-6">
+                <div className="flex items-start space-x-4 p-4 bg-lion-cream/30 rounded-2xl">
+                  <MapPin className="text-lion-orange mt-1 flex-shrink-0" size={24} />
+                  <div>
+                    <div className="font-bold text-lion-dark text-lg">123 Artisan Avenue</div>
+                    <div className="text-gray-600 text-sm">Downtown District, City, State 12345</div>
+                    <div className="text-lion-orange text-sm font-medium mt-1">Prime downtown location</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4 p-4 bg-lion-cream/30 rounded-2xl">
+                  <Phone className="text-lion-orange mt-1 flex-shrink-0" size={24} />
+                  <div>
+                    <div className="font-bold text-lion-dark text-lg">(555) 123-LION</div>
+                    <div className="text-gray-600 text-sm">Call for reservations & catering</div>
+                    <div className="text-lion-orange text-sm font-medium mt-1">Available 7 days a week</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4 p-4 bg-lion-cream/30 rounded-2xl">
+                  <Mail className="text-lion-orange mt-1 flex-shrink-0" size={24} />
+                  <div>
+                    <div className="font-bold text-lion-dark text-lg">hello@lionscafebakery.com</div>
+                    <div className="text-gray-600 text-sm">We'd love to hear from you</div>
+                    <div className="text-lion-orange text-sm font-medium mt-1">Quick response guaranteed</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-3xl p-10 shadow-xl border border-lion-orange/10">
+              <div className="flex items-center mb-8">
+                <div className="w-12 h-12 bg-lion-orange/10 rounded-full flex items-center justify-center mr-4">
+                  <Clock className="text-lion-orange w-6 h-6" />
+                </div>
+                <h3 className="text-2xl font-playfair font-semibold text-lion-dark">Operating Hours</h3>
+              </div>
               <div className="space-y-4">
-                <div className="flex items-start space-x-4">
-                  <MapPin className="text-lion-orange mt-1" size={20} />
-                  <div>
-                    <div className="font-semibold text-lion-dark">123 Artisan Avenue</div>
-                    <div className="text-gray-600">Downtown District, City, State 12345</div>
-                  </div>
+                <div className="flex justify-between items-center p-4 bg-lion-cream/30 rounded-2xl" data-testid="hours-weekday">
+                  <span className="text-gray-700 font-medium">Monday - Friday</span>
+                  <span className="font-bold text-lion-dark text-lg">6:00 AM - 8:00 PM</span>
                 </div>
-                <div className="flex items-start space-x-4">
-                  <Phone className="text-lion-orange mt-1" size={20} />
-                  <div>
-                    <div className="font-semibold text-lion-dark">(555) 123-LION</div>
-                    <div className="text-gray-600">Call for reservations & catering</div>
-                  </div>
+                <div className="flex justify-between items-center p-4 bg-lion-cream/30 rounded-2xl" data-testid="hours-saturday">
+                  <span className="text-gray-700 font-medium">Saturday</span>
+                  <span className="font-bold text-lion-dark text-lg">7:00 AM - 9:00 PM</span>
                 </div>
-                <div className="flex items-start space-x-4">
-                  <Mail className="text-lion-orange mt-1" size={20} />
+                <div className="flex justify-between items-center p-4 bg-lion-cream/30 rounded-2xl" data-testid="hours-sunday">
+                  <span className="text-gray-700 font-medium">Sunday</span>
+                  <span className="font-bold text-lion-dark text-lg">7:00 AM - 7:00 PM</span>
+                </div>
+              </div>
+              <div className="mt-8 p-6 bg-gradient-to-r from-lion-orange/5 to-lion-orange/10 rounded-2xl border border-lion-orange/20">
+                <div className="text-gray-700 flex items-start">
+                  <Clock className="text-lion-orange mr-3 mt-0.5 flex-shrink-0" size={20} />
                   <div>
-                    <div className="font-semibold text-lion-dark">hello@lionscafebakery.com</div>
-                    <div className="text-gray-600">We'd love to hear from you</div>
+                    <div className="font-semibold text-lion-dark mb-1">Daily Fresh Baking</div>
+                    <div className="text-sm">Fresh pastries available daily starting at opening time. Weekend brunch specials served until 2:00 PM.</div>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl p-8 shadow-lg">
-              <h3 className="text-2xl font-playfair font-semibold text-lion-dark mb-6">Operating Hours</h3>
-              <div className="space-y-3">
-                <div className="flex justify-between items-center" data-testid="hours-weekday">
-                  <span className="text-gray-700">Monday - Friday</span>
-                  <span className="font-semibold text-lion-dark">6:00 AM - 8:00 PM</span>
+            <div className="bg-white rounded-3xl p-10 shadow-xl border border-lion-orange/10">
+              <div className="flex items-center mb-8">
+                <div className="w-12 h-12 bg-lion-orange/10 rounded-full flex items-center justify-center mr-4">
+                  <Instagram className="text-lion-orange w-6 h-6" />
                 </div>
-                <div className="flex justify-between items-center" data-testid="hours-saturday">
-                  <span className="text-gray-700">Saturday</span>
-                  <span className="font-semibold text-lion-dark">7:00 AM - 9:00 PM</span>
-                </div>
-                <div className="flex justify-between items-center" data-testid="hours-sunday">
-                  <span className="text-gray-700">Sunday</span>
-                  <span className="font-semibold text-lion-dark">7:00 AM - 7:00 PM</span>
-                </div>
+                <h3 className="text-2xl font-playfair font-semibold text-lion-dark">Connect With Us</h3>
               </div>
-              <div className="mt-6 p-4 bg-lion-cream rounded-xl">
-                <div className="text-sm text-gray-600 flex items-start">
-                  <Clock className="text-lion-orange mr-2 mt-0.5 flex-shrink-0" size={16} />
-                  Fresh pastries available daily starting at opening time. Weekend brunch specials served until 2:00 PM.
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-2xl p-8 shadow-lg">
-              <h3 className="text-2xl font-playfair font-semibold text-lion-dark mb-6">Connect With Us</h3>
+              <p className="text-gray-600 mb-6">Follow us for daily updates, behind-the-scenes content, and exclusive offers!</p>
               <div className="flex space-x-4">
                 <a 
                   href="#" 
-                  className="w-12 h-12 bg-lion-orange hover:bg-lion-orange/90 rounded-full flex items-center justify-center text-white transition-colors duration-200"
+                  className="flex-1 group bg-lion-orange/10 hover:bg-lion-orange text-lion-orange hover:text-white rounded-2xl p-4 flex items-center justify-center transition-all duration-300"
                   data-testid="social-instagram"
                 >
-                  <Instagram size={20} />
+                  <Instagram size={24} className="mr-2" />
+                  <span className="font-medium">Instagram</span>
                 </a>
                 <a 
                   href="#" 
-                  className="w-12 h-12 bg-lion-orange hover:bg-lion-orange/90 rounded-full flex items-center justify-center text-white transition-colors duration-200"
+                  className="flex-1 group bg-lion-orange/10 hover:bg-lion-orange text-lion-orange hover:text-white rounded-2xl p-4 flex items-center justify-center transition-all duration-300"
                   data-testid="social-facebook"
                 >
-                  <Facebook size={20} />
-                </a>
-                <a 
-                  href="#" 
-                  className="w-12 h-12 bg-lion-orange hover:bg-lion-orange/90 rounded-full flex items-center justify-center text-white transition-colors duration-200"
-                  data-testid="social-twitter"
-                >
-                  <Twitter size={20} />
+                  <Facebook size={24} className="mr-2" />
+                  <span className="font-medium">Facebook</span>
                 </a>
               </div>
             </div>
           </div>
 
-          <div className="bg-white rounded-2xl p-8 shadow-lg">
-            <h3 className="text-2xl font-playfair font-semibold text-lion-dark mb-6">Send Us a Message</h3>
+          <div className="bg-white rounded-3xl p-10 shadow-xl border border-lion-orange/10">
+            <div className="flex items-center mb-8">
+              <div className="w-12 h-12 bg-lion-orange/10 rounded-full flex items-center justify-center mr-4">
+                <Mail className="text-lion-orange w-6 h-6" />
+              </div>
+              <h3 className="text-2xl font-playfair font-semibold text-lion-dark">Send Us a Message</h3>
+            </div>
             <form onSubmit={handleSubmit} className="space-y-6" data-testid="contact-form">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
